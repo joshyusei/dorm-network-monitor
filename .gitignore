@@ -1,0 +1,29 @@
+## --- Visual Studio 專用 ---
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+
+## --- 建置產物 ---
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+## --- 測試與分析 ---
+TestResults/
+*.msi
+*.msix
+*.appx
+
+## --- 外部套件 ---
+packages/
+!packages/repository.config
+
+## --- 作業系統檔案 ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini

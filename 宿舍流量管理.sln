@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31515.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "宿舍流量管理", "宿舍流量管理.csproj", "{00EC8793-398F-4546-9A97-318BF90737EE}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "宿舍流量管理_setup", "..\宿舍流量管理_setup\宿舍流量管理_setup.vdproj", "{E28A30A4-D978-42AF-B05B-36504E36BB28}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00EC8793-398F-4546-9A97-318BF90737EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00EC8793-398F-4546-9A97-318BF90737EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00EC8793-398F-4546-9A97-318BF90737EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00EC8793-398F-4546-9A97-318BF90737EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E28A30A4-D978-42AF-B05B-36504E36BB28}.Debug|Any CPU.ActiveCfg = Debug
+		{E28A30A4-D978-42AF-B05B-36504E36BB28}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3671C690-C30B-49B2-B686-A201AB9D82E2}
+	EndGlobalSection
+EndGlobal
